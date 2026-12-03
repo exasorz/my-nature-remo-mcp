@@ -1,6 +1,7 @@
-{
+﻿{
   "name": "my-nature-remo-mcp",
   "version": "1.0.0",
+  "license": "MIT",
   "type": "module",
   "bin": {
     "my-nature-remo-mcp": "./dist/index.cjs"
